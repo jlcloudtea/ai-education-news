@@ -5,8 +5,16 @@
     <link>https://jlcloudtea.github.io/ai-education-news/</link>
     <description>Curated AI and Education news for MagicMirror</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 20:03:01 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:16:07 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>College Board Cyberattack Exposes Student Data, Uses AI Tool - Forth.News</title>
+      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE14R1Z2YUlZYWtpU0ZEU1VieU9Qa0lkWHpwSm94X1R0ZXpnNEF6dTVOMGNCa2xIa0NlQ1dGV1RnTkUyMktZVVJETk16Wm1xOVMzNzV3VG5TWHJZRU9fczUzNktB?oc=5</link>
+      <description>Source: Google News - AI Education — College Board Cyberattack Exposes Student Data, Uses AI Tool Forth.News</description>
+      <pubDate>Sat, 28 Nov 2026 22:33:33 +0000</pubDate>
+      <guid isPermaLink="false">urn:sha256:59c1b63544fae8f93474ef502299ffbfa6bc77fd830f5d6042a79e7678064844</guid>
+      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
+    </item>
     <item>
       <title>Teacher education reforms: Govt announces AI labs, rural teacher incentives and rent loan guarantees - Modern Ghana</title>
       <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3SXlPc1oyQ05yUl9IX2gwaDBRTk1qQVZ1bnp5R3ZuRUVjakJyZWY3NnhxMVdHYXkzbGFqTHRMNVRycEhiWExjQzYyRVM0YVBJRVFlN0pNWnpjdlpaalo5ZUpyck7SAVxBVV95cUxQZ1QwcVQ5N3Q4RjFLNHRxR2lzVGhoVnEwcDR1WlJJQ0RMdXhkWDRxSVltTldjU0k4NDRrQktpcHRFZ3BMZFB6RFYyNmFHVkJzelI1N2k5NnlkTGN6Nw?oc=5</link>
@@ -32,6 +40,14 @@
       <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
     </item>
     <item>
+      <title>Stony Brook University And OpenAI Study How AI Collaboration Changes Human Creativity - Pulse 2.0</title>
+      <link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbnV0YzhoR3NMLWMxTWk5VDRnRVRpbjl2Yi1rRVYzSTJOazVhYU42NG9jUXNLSHFMLUx5V2dsTW9VRER0OWFSbWxMcmFkNGhaNlVpd2IwSEJNck9DVndMV2hna2ZjMDFveTdTUFlKTUViUWwwQ3Z1QVpkNnJ5YjFveFIxYlB5V0Z2N1lvNkViUXF5dndGMEkzOERKRjdKc3hEV1Y0SW1rRHk?oc=5</link>
+      <description>Source: Google News - AI Education — Stony Brook University And OpenAI Study How AI Collaboration Changes Human Creativity Pulse 2.0</description>
+      <pubDate>Sat, 28 Nov 2026 13:34:22 +0000</pubDate>
+      <guid isPermaLink="false">urn:sha256:52b0065fc9e8e72c83bafaad8d5c1c50c23f49c7ffb840b478af128140f3917b</guid>
+      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
+    </item>
+    <item>
       <title>Chile's appeals court upholds university expulsion after dentistry student used ChatGPT during a supervised exam - Latin Times</title>
       <link>https://news.google.com/rss/articles/CBMiggFBVV95cUxOWTZ3TFBDZE5pWmdXUmFiSlp6aHlCZkl1UHh2QWZUdEF4ZzJoRFVveWlfeFNGclNScmhlbmtHM1U5Qm5rVkpCN0tKT1diUElIcnVfcEZId19vMlNRSWlIQVVsekdMdy12cVNQLWNxeDIwaFFYeV93TWJDZkZiRFNBckZ3?oc=5</link>
       <description>Source: Google News - AI Education — Chile's appeals court upholds university expulsion after dentistry student used ChatGPT during a supervised exam Latin Times</description>
@@ -46,14 +62,6 @@
       <pubDate>Sat, 28 Nov 2026 00:16:08 +0000</pubDate>
       <guid isPermaLink="false">urn:sha256:0c38f10bf06684d6e18f0af7efa7754b2050cfe3fcb77b5f13d02a35472c2b62</guid>
       <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22generative%20AI%22%20OR%20LLM%29%20%28%22higher%20education%22%20OR%20university%20OR%20college%20OR%20assessment%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Higher Education</source>
-    </item>
-    <item>
-      <title>Certvia Showcases AI Education Assessment at SEAMEO Learning Forum 2026 - FinancialContent</title>
-      <link>https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdjdrdGw3Yy1qWlotN2gzTVBkaGVSSnZqc0E5QmpQazJEZ3ZqSnJLTE44UXRSTGhTU0lQZkdsX25zZWY0ZWtNbzNtdG1QUXJSVHlfNzNNOHRjZDBqcDFLaGtfa0M4TExybUgxcEJUczZkT1o0cHdxUVd3RURyb3p6NG5VSUdTTVJDQ1g4Y1BFbVVNVTlkLTRpNHVINkVKekhUWTcxZm94Z2FudlJ2VWRpbEdDUXpib0hzd3RSbEVKbnhRdUJGRDIxMk9CWTZ2TURiQkFLTl9MMlkyei0tZEJHSHd3MA?oc=5</link>
-      <description>Source: Google News - AI Education — Certvia Showcases AI Education Assessment at SEAMEO Learning Forum 2026 FinancialContent</description>
-      <pubDate>Fri, 27 Nov 2026 17:51:00 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:cbade0e6b97a4982a754eb806202bad280f8a1a67341564ae9034eb6a35d0b14</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
     </item>
     <item>
       <title>Manchester University Receives $5 Million Artificial Intelligence In Higher Education Grant - InkFreeNews.com</title>
@@ -126,14 +134,6 @@
       <pubDate>Thu, 26 Nov 2026 07:30:00 +0000</pubDate>
       <guid isPermaLink="false">urn:sha256:34728086ce3766f7918f7e279286f09440f672b06d4aa7693c6f8a63347d8cdf</guid>
       <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
-    <item>
-      <title>Caroline Clewley to lead Imperial College London’s new university-wide AI teaching center - EdTech Innovation Hub</title>
-      <link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMlZZRkNlVElOZE9qbHVUUWJmczhtZmhJQ3hVbXd6dDZfWFVxaDhLMm1Id2FLOTNqSzRlYUs5M3pFMHZhaDBqQ093VUxuRE1CUWdfN2Vua1lUWmpWUjV2OGszYm9RQlVtRXNYcjVhOUdWQTBZUHBQNEI2blAybkFnN3ctdi1DajB4RHJLeGlSYUtQMVlickE1MHRMTlJmRF9ZbmdnWkNvTFFlMExtVkZYX2hpSkRJVzFQYmoxQVRhaGNic3JGc3BpSA?oc=5</link>
-      <description>Source: Google News - AI Higher Education — Caroline Clewley to lead Imperial College London’s new university-wide AI teaching center EdTech Innovation Hub</description>
-      <pubDate>Thu, 26 Nov 2026 00:19:32 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:278221e4ae676c1df8fb4b6452b51890b705d37add3317f408088cac137094e7</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22generative%20AI%22%20OR%20LLM%29%20%28%22higher%20education%22%20OR%20university%20OR%20college%20OR%20assessment%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Higher Education</source>
     </item>
     <item>
       <title>Opinion: 4 Approaches to Keep Students from Offloading Their Thinking to AI</title>
