@@ -5,175 +5,39 @@
     <link>https://jlcloudtea.github.io/ai-education-news/</link>
     <description>Curated AI and Education news for MagicMirror</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 10:54:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:27:10 +0000</lastBuildDate>
     <ttl>60</ttl>
     <item>
-      <title>UK education shake-up aims to adapt schools to an AI world - Tomorrow's Affairs</title>
-      <link>https://news.google.com/rss/articles/CBMikAFBVV95cUxORkZCX3ZVbGFSUEpMcGRNS0RLWXNMaGdzWXdQOE9hQ3FCWk1UdDh5aGFiRm5WNmpFNGFjQXdlWkIwU1MzOWU3eVplRjJRLWxqLVVfYkZneDJFcGlmUzhfTEhJQWNRZndDb2xYQURFVldiaTNVMm1mN0tsd0hQOWNwY3pybXpjYjdSdDI4dmd4dW0?oc=5</link>
-      <description>Source: Google News - AI Education — UK education shake-up aims to adapt schools to an AI world Tomorrow's Affairs</description>
-      <pubDate>Wed, 02 Dec 2026 08:39:15 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:6fb2d8c61c75e969ea0ee5bd04f0717055d72a336b83deb60b5b71aa27492691</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
+      <title>Teaching in the Age of AI: Use It, Explain It, and Prepare Students for a World Transformed by It</title>
+      <link>https://www.edsurge.com/news/teaching-in-the-age-of-ai-use-it-explain-it-and-prepare-students-for-a-world-transformed-by-it</link>
+      <description>Source: EdSurge — K-12 AI approaches should be multifaceted and, most importantly, include preparing students for a world transformed by AI.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">urn:sha256:59918df52cf69806d2dd62d43e1b7f4839e9d6e831e5ec1f7ed1f2a17c29126f</guid>
+      <source url="https://www.edsurge.com/articles_rss">EdSurge</source>
     </item>
     <item>
-      <title>Karnataka partners with Anthropic to train 1,000 college students in AI - The South First</title>
-      <link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbzc0Q0FibU5aZWtEbG0wbExwRVFWaThSMmhwLWJ4a2JyVFFLVVlQTTNqZThEZ2dIOWQ5eHQzWHNzbDhtWi1LLUZPZFlzY3pUb1Zfc3dQZ1UzSmJfbXVJUTVOT2FOc1FwWl9SUXJXaHFacHA3NExjNDExRlhDVEp4MzM4REtPOWZlMjhOTmgtMWNpSmR1WUhHc0ZoRlZaWE9NQmI0M2RhMFpHOUE?oc=5</link>
-      <description>Source: Google News - AI Higher Education — Karnataka partners with Anthropic to train 1,000 college students in AI The South First</description>
-      <pubDate>Wed, 02 Dec 2026 08:13:08 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:459a0cafe63190f71b63563b75ec1a40c1905f84fa88c420e1821b278c2c1837</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22generative%20AI%22%20OR%20LLM%29%20%28%22higher%20education%22%20OR%20university%20OR%20college%20OR%20assessment%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Higher Education</source>
+      <title>Expanding the impact of AI in K12 education</title>
+      <link>https://www.microsoft.com/en-us/education/blog/2026/12/expanding-the-impact-of-ai-in-k12-education</link>
+      <description>Source: Microsoft Education Blog — Explore four ways AI in K-12 education can support student learning, reduce educator workloads, improve school operations, and strengthen data security. The post Expanding the impact of AI in K12 education appeared first on Microsoft Education Blog .</description>
+      <pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
+      <guid isPermaLink="false">urn:sha256:98f30098b5f833421c80bade7dddabf7235755981ef1e75dbf9dd5686d312746</guid>
+      <source url="https://www.microsoft.com/en-us/education/blog/feed/">Microsoft Education Blog</source>
     </item>
     <item>
-      <title>UNC has expanded AI across the classroom and the University in 2026 - The Daily Tar Heel</title>
-      <link>https://news.google.com/rss/articles/CBMikwFBVV95cUxQdm5qMXhuYjd0Ri0zZ05JWGVRdHdOdkc3N0NWai00QnVOazk1bXFPVFdHemVSVWZ6VTdXcFNCbE5uc0c5a1JGXy1ySUZuU2E2QU10QUZ2bjlJVWFLRm9fNDR0V0Nzb1RaSDZEaThrTm0tYmVmbjQtQXRyaVQ0Vkc0V2lxUWRwSTZKS0V1UHROcjFad2M?oc=5</link>
-      <description>Source: Google News - AI Education — UNC has expanded AI across the classroom and the University in 2026 The Daily Tar Heel</description>
-      <pubDate>Wed, 02 Dec 2026 07:47:48 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:29818a5f410ea86f921ffde57994d06ffb3188e4fa47d1d8ddc955180a162b11</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
+      <title>Why a Teacher in the Loop Isn’t Optional in the Classroom</title>
+      <link>https://www.edsurge.com/news/why-a-teacher-in-the-loop-isnt-optional-in-the-classroom</link>
+      <description>Source: EdSurge — Guests on the latest “This Week with EdSurge” podcast say teachers need to be present to catch what artificial intelligence misses.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">urn:sha256:daba922a5d2db0605f32c2fe2c4c6a909705a901aa3c1001fd1fc0084dc3bcf9</guid>
+      <source url="https://www.edsurge.com/articles_rss">EdSurge</source>
     </item>
     <item>
-      <title>Bernie Sanders tells students: AI is making a bad job market worse; student debt going off the roof - The Times of India</title>
-      <link>https://news.google.com/rss/articles/CBMijAJBVV95cUxNOGxublZ2WXRCcENad2RkZEtaQ3EyS0ExdWNrOXFLanE5QXRxMUhGek05TWVTbVNGSWc4VUpMQS1nNmJVa1JOMElwSTk1d1l5T0RMOU5HVkhLUmVxM3ZYaHBCZURvVnZmS1FhbkVBaURFOTloTkxINUQzX3RaQjI4ZmFyTTNUZGxMYmVPY2tkTElldkN1WGNnMUVKWEUxS2FPb1BlWTUzTjFyWnF5alVKTjVPZmtGc2VzNEtjME9CNTV4T0p1LW9nX194OERzR2w2VDQ2Y1lSdWNMVWItQl9tVXVGY3NtX19TWTNkT0tZNFN5dzItVXh6YkxOdndMZzBlY3AxMDZ5eTc3OWct0gGSAkFVX3lxTE1HR25Vcm0tVHZrOFhESG01Q01jR1FvXzdZa3VZWVZyOTRHUEQ4QkZ2X1hZcFFqVDF0TDhtcVFONXFBQnhscXBsb052SVdzdzJsRlpzaGRhcEZGZWRETlhTTVdGVjloSEJqNXF5Y0VzaXV0Z1dmZHNNNjEwYWQtOG02eXZuUlJnQVlSa3dnbjdXU2JTbUtVX3hQNzFWendBTUJTUUdydmlzR1VSZnNXaHlvSDhkLUxOaHotS1NFLU1JLTducDM0cE95Uk9UNGJiUW1VRHk2cGpYSlFaQUFNUjlpU0gyNnZZRlNXMUJjNXRPTlVVNVdESTlHa0s3RG52UW1kM1JUcEJFbXk3a1pTWGZ5anc?oc=5</link>
-      <description>Source: Google News - AI Education — Bernie Sanders tells students: AI is making a bad job market worse; student debt going off the roof The Times of India</description>
-      <pubDate>Wed, 02 Dec 2026 07:28:00 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:8322381cc6b6c0e009f4c66eee69e24e66c5b9780a85dbceb05268729ea1e960</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
-    <item>
-      <title>Parents sue Google to remove Gemini AI from school apps - Inshorts</title>
-      <link>https://news.google.com/rss/articles/CBMinwFBVV95cUxOc3JxVV9nTGtnc3VhLW83WHJzejFhS2JzZU9VQ29DS1RQZlVOZklWbFBqcFRCMXBYNnlaMDlSbXR5UXFnU2YtSFptdlAzdEdRRHNfcFIydmZteUdqbUN5bzBqNkFCb2ZRRnc4Tks4Z3VQdmJtR2ZYUlA3THU4SzJOdl9lOTZybDltOWx6cEJKZm15ck1TUGlMTlNUejc0QlE?oc=5</link>
-      <description>Source: Google News - AI Schools — Parents sue Google to remove Gemini AI from school apps Inshorts</description>
-      <pubDate>Wed, 02 Dec 2026 07:02:19 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:b3e83a3db98dbd77af5c4a9ac49772f7f3b7c41d567d7ce4d720321693b408ec</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20ChatGPT%20OR%20Copilot%29%20%28K-12%20OR%20school%20OR%20classroom%20OR%20teacher%20OR%20curriculum%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Schools</source>
-    </item>
-    <item>
-      <title>Kookmin University to Launch AI Startup Master's Track for Vietnamese Students in 2027 - 파이낸셜뉴스</title>
-      <link>https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fdnR0SGs2RTFMeThjZDJPTHQzYWhMb1NzM21sZmpJem9DOUQtc2EzZlg2am5ZMVlPcHY4RGQ5d1hlbGxqSURVbTNnYUZVYXhrUzNqTXV6S0s?oc=5</link>
-      <description>Source: Google News - AI Higher Education — Kookmin University to Launch AI Startup Master's Track for Vietnamese Students in 2027 파이낸셜뉴스</description>
-      <pubDate>Wed, 02 Dec 2026 06:50:14 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:7530fdb3b82af03c2e2585aab3009fe3ec11b6461262320f69ab7e9c29271b55</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22generative%20AI%22%20OR%20LLM%29%20%28%22higher%20education%22%20OR%20university%20OR%20college%20OR%20assessment%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Higher Education</source>
-    </item>
-    <item>
-      <title>Google faces backlash over AI in schools: Parents from eight states sue to remove Gemini from education products, lawmakers urge DOJ and FTC investigation - Education Times</title>
-      <link>https://news.google.com/rss/articles/CBMiugJBVV95cUxNc1RhZHJ2Q2JGRXJTVmVfeEEwQTNRaFVNRlVod09EamJNOFNLRlVZazhablF6OGd2Z0ZidE9qN3dEOFhaYUlpVV9ld2dTSFVmS2M1RlBJd0RiRjU2X0EwV3l6Mmw3eHo4ZDhVUms3ekNJWXdDb1pxWUVOT1lfc2F0dUtZM1JoUVh6Wk5BSG9SQ1NIUl9uTk9hQW9tT2NnbFZmYVByVi1mQjRXZ2swTXA4MGVXMUlyQlRmVFgtQmxsSno3YmtSUnRYMEFHOUxaUFR0eUtrbC1ORl9CcUJlTkZ4d1dIczdJR0lhSWJoMmZnUEVPN2RabTZPdGFkVVR1THRrRFd1aHI3ZGVfWS02Nm04SlRCOUhGOEdIeVJPcTU4dVc1NkNYOWZqdFdEUUJqa1NTNWVFeGRlV2xQUQ?oc=5</link>
-      <description>Source: Google News - AI Education — Google faces backlash over AI in schools: Parents from eight states sue to remove Gemini from education products, lawmakers urge DOJ and FTC investigation Education Times</description>
-      <pubDate>Wed, 02 Dec 2026 05:11:00 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:e7b78b64422770606cd56b14e5d998695db8be209551f4eb1c27c0c5b86e1c0f</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
-    <item>
-      <title>Parents file lawsuit to remove Google’s Gemini AI from schools - Ticker News</title>
-      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxQTk1MZTdpRENJT0Voa2c5MGFrWU5FNjFCeW9nLTRXazE0ZmZoNXpicW0zcVM0Wk5hMjN0dVEzZzQ0Vm95Q3VSSV9RQUNmdEV6ZE1RYTA1aUJUMC1kMEY3V3pBMDdDLUtnUHlMYVRLb3kyWWYzY3NwWWEzcHpTQ01lR2c2QWc0WW9tTUNmbw?oc=5</link>
-      <description>Source: Google News - AI Education — Parents file lawsuit to remove Google’s Gemini AI from schools Ticker News</description>
-      <pubDate>Wed, 02 Dec 2026 03:51:37 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:332882b5b81d3829851b9fe926fb975b14fa25e05b02ba457ed9e2688c875505</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
-    <item>
-      <title>Kent ISD career and technical education enrollment grows as students consider AI’s impact on jobs - FOX 17 West Michigan News</title>
-      <link>https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNjdXb1V2TUx4MGdPRlQzYVB2VUVlbG0zWHhZZi1zRVJoczVfXzJvZnA5VXU3cGc5MDkyV0lBdnJOZWE2QnpmSGZhOVJCSVNZaDVfcXREbXJSelJ3OFEzQzFna1RZVzQ2U0tKWUFWdHBwNGFNekNvMlZaenRlVU5aeGpvQlVfQWhaM3J5bWVKQnduOFJpZk9qbjZxZVh3OXFadFFZMGlLdjQ1WmhvY1k5cnhDeTM2NDRzSGtVRnB4ZElmejZ5dmR0alJpRUVGX2gtSkFuQU9URU8zbWNfNGpfXzhZZlFXQ3dtUVNicGZ1SFdaMzhiQ2JybVg2akV4Zm8?oc=5</link>
-      <description>Source: Google News - AI Education — Kent ISD career and technical education enrollment grows as students consider AI’s impact on jobs FOX 17 West Michigan News</description>
-      <pubDate>Wed, 02 Dec 2026 02:40:20 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:8128f4ceee1c1eabd03f0d3b6a3456874cd07a85e01f2044fc9c82a804a9035a</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
-    <item>
-      <title>US parents sue Google to ‘eliminate’ Gemini AI technology from schools - The Guardian</title>
-      <link>https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVpUcGczaEFsb08tbGtyVFhSTFJTekhQam5RZ0lHWkl0T2l5V0pSNDdpcjNoVWRiY3B2NHEzTXhKeUplbVF2amVtZjBlWVNBQjBKcFNuN1A3ZXBxbE1DVjc0NHpVMmIzaDhjbTdWVF9tNDBjcG1lVDJWZmc3XzJxc0dOOA?oc=5</link>
-      <description>Source: Google News - AI Education — US parents sue Google to ‘eliminate’ Gemini AI technology from schools The Guardian</description>
-      <pubDate>Wed, 02 Dec 2026 02:38:00 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:5b3a70508bdfeb09275d571257d1825393813a58f4d0d8f7626324eaa120bd43</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
-    <item>
-      <title>Students caught using AI to fake doctor’s notes and skip school - The Korea Herald</title>
-      <link>https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YckFudFA5eENDZ2VkTVRsZDNVMDNDR0pSRHQ5ZG1hNEZOQkhWb0I0SU9nQnB4aVBYdlMyTGdxeVlzSGxIX0kxZ25kT0lJSU51ckRPMlJTSQ?oc=5</link>
-      <description>Source: Google News - AI Education — Students caught using AI to fake doctor’s notes and skip school The Korea Herald</description>
-      <pubDate>Wed, 02 Dec 2026 02:13:53 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:61f5060aca1fac97ec701ae69f11d712252f98f5965e8e94dbc41e30b4139ee2</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
-    <item>
-      <title>China unveils AI education framework for schools — Channel NewsAsia - UA.NEWS</title>
-      <link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUdScTlMNk5zbi14QThzdGFzZGNoM0Z1VVVPUG85UTNNZE9pWEZGREduRXRqdUk5MUZtUWhiMVRLRmZQZzBkVUJGVXFsNU11eHBRZFk5UnJQSkpSa2d1QjFpb09DMy14aW1kak9VeGxFcUhyVnVVQkNPTEdQZWthN09wWW1RN0dnRF9MSUd1VVI5Y3pobHQ5c293Vkp2bjN1UXBFdlFKZHQ?oc=5</link>
-      <description>Source: Google News - AI Education — China unveils AI education framework for schools — Channel NewsAsia UA.NEWS</description>
-      <pubDate>Wed, 02 Dec 2026 01:28:28 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:627b92e619e4253db0b25172dce7fe5801ff6d5fcb63df22af6a195d038ab1d2</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
-    <item>
-      <title>Half of South Korean College Students Distrust This Year's Admissions Amid AI Cheating Concerns - 매일경제</title>
-      <link>https://news.google.com/rss/articles/CBMiUkFVX3lxTE03QTFKUmJUR0o5aGQ4OV9kQzdLZnhweFFLQ25nVTdNSENxZE1tVjU3NVVWTjhfQzVMUk54LW91aFZYcjN3a0xFZ3luUkM4X1JwM1E?oc=5</link>
-      <description>Source: Google News - AI Higher Education — Half of South Korean College Students Distrust This Year's Admissions Amid AI Cheating Concerns 매일경제</description>
-      <pubDate>Wed, 02 Dec 2026 01:25:15 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:0fb89deb7e9f411fd6048d077231ed563d86884c63e8f36fc5fb7afd847e12e8</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22generative%20AI%22%20OR%20LLM%29%20%28%22higher%20education%22%20OR%20university%20OR%20college%20OR%20assessment%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Higher Education</source>
-    </item>
-    <item>
-      <title>AI reliance in K-12 classrooms threatens the future of higher education - Daily Bruin</title>
-      <link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa2dTMWtOSmFoU0d1VTA3ci02WmthVGdOek10SDd3T2xYVExCTUZlVTI4YkVnOGFyWVZxaUVFTlF1Y2lUUjM0Yml6QmhNYW1mSU1pd0lES0dsbFdZOFdqdHk0MVJoaTlJZ2RGYzZ3SkM0dWctMExmTHJ5X2FreTM0dU1qZXQ4NW5vTGx2dVZ3aUp6YXo4SmlLRm1zb213TkEyY1ZqN2xmWUg?oc=5</link>
-      <description>Source: Google News - AI Education — AI reliance in K-12 classrooms threatens the future of higher education Daily Bruin</description>
-      <pubDate>Wed, 02 Dec 2026 01:05:00 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:8b6bbe49bb86bd1d8e6e90db7786ce1419db42b2670baf1de6c8572ddb0c9401</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
-    <item>
-      <title>Former teacher builds RM300 AI robot for students - Free Malaysia Today</title>
-      <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxOMkVtbHZEM1NiQmtSNzBkcUhObWZReDJyNXlVTTdPc3hVc0xpOEFPVFF1am12VHYxQzlSRURDd3FwczludU5UbWR4UE9yTzZlMmZRRXBQVDc0ODJGZDVLcWZhTVU0VTNJdGJIVENCSktmN20yekRwZU1GcmNST0Z2LUZkS3AwNVZiMDZHSjJja3Vlb1NwNUZkWHR1bGYtNW5PVjBBTllHQ21UU0lLeVU0cw?oc=5</link>
-      <description>Source: Google News - AI Schools — Former teacher builds RM300 AI robot for students Free Malaysia Today</description>
-      <pubDate>Wed, 02 Dec 2026 00:30:00 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:c06b984925baf2e73ab06ed50e4c99bc39a470f0d64a22d7671311d6f80bddcf</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20ChatGPT%20OR%20Copilot%29%20%28K-12%20OR%20school%20OR%20classroom%20OR%20teacher%20OR%20curriculum%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Schools</source>
-    </item>
-    <item>
-      <title>Huntington University receives $5 million grant from Lilly Endowment Inc. for artificial intelligence (AI) programs - The Huntington County Tab</title>
-      <link>https://news.google.com/rss/articles/CBMi-gFBVV95cUxPaVdEWU5lZnF4ZWxtaEc3N3FkYzczYWdqc2ZDTEdFNC1DY3I5ZUV0Z1YybllrY2ZfbktHUDFuZU9lc1daODkxZmNVRzBST1ZPR1NScDkxZ3pHOXRwcGRTRzJlNWN5NXFpWnl5Y2p2ZWs2TkwyN0syMWxOWEc0OHJqN0xuS3kxb0QycEhVOEtaWi1ieDVxQU56UnZrcjV0RVJ1TDJsZE9yaUFfSzM2NjNld2tldTZyajJiMFRZZHkxaGNnMExQOWpFcjV4ZHFCeGt5QXBEMXpjZkFpN2VLMVctSGhEOXpqTmkyTGVrVVhYWTV2a2xWaUpSSElB?oc=5</link>
-      <description>Source: Google News - AI Education — Huntington University receives $5 million grant from Lilly Endowment Inc. for artificial intelligence (AI) programs The Huntington County Tab</description>
-      <pubDate>Wed, 02 Dec 2026 00:19:57 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:22ccdf6122eae1b69536fe573098dd1398c5bebaa6031f90d1e0d1267f85b19e</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
-    <item>
-      <title>University of Leicester secures £744,582 for AI and digital teaching facility - EdTech Innovation Hub</title>
-      <link>https://news.google.com/rss/articles/CBMitwFBVV95cUxNLVlrYkZLbkM5Y1lTTUNYVE1pLWR5U2VhZnR6NEdNRFpiRm9iaXk2UEViQmwxVWUyN3k5S0xtTElpZjVSTEhsT0Z0eEhUb3lNNXZUenhlemVoUlYtampKTDMyNU1JRFlHYUQ5Mm90X01SY2dNZHdZMHdiNTVJSzlMZVRBdWlJYjdKbWxvcU5NMmtxdEtaLXVZMmtTUHZoYW5HdlpvQ1Yxd1VvQWQxenM3NU95VE92QlE?oc=5</link>
-      <description>Source: Google News - AI Education — University of Leicester secures £744,582 for AI and digital teaching facility EdTech Innovation Hub</description>
-      <pubDate>Wed, 02 Dec 2026 00:03:24 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:8577742f4a34000b34d9676a71a1ab46b7a8de5a6d825a5452012b4ed62ed32f</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
-    <item>
-      <title>The College AI Problem Starts in High School - EdTech Magazine</title>
-      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxPVjRmb0RqMGc5Sks2U1M1RkNIUzZ5S2p3MTZQN3M0a3ZNT290M2N0VVJQckVSWlRxWDMxaW9jSDBuSlE4OW9ydmo1d1ZZekh6MWdZelUyYU1iQ25qSVJxSjBKajBoVWtpTk1XcmZhYzV4UVE4ODlMVEMxZ1g5ckVuZ3JQYVQ3bWlDSTduWg?oc=5</link>
-      <description>Source: Google News - AI Education — The College AI Problem Starts in High School EdTech Magazine</description>
-      <pubDate>Tue, 01 Dec 2026 19:38:49 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:608d02da258ef43a05729b861be1ed63d56aeceabceb8e753eb110554311c077</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
-    <item>
-      <title>College Students Taught Themselves How to Use AI. Universities Are Still Catching Up. - WIRED</title>
-      <link>https://news.google.com/rss/articles/CBMivwFBVV95cUxONW9yT2R3YjhOY1lKTWJPYXB5UllSbFc3Tks3Q0pUN3ZENmxyai1TS19FbXJMU0UwWFhyb2hYQ3ZpT3l0V2VuVHBYbnAtSkw3d3pGZm85V0VvdXJrMktsTXJZNDBXM2dGWWlmd3RvWDFLYTBuUnQ1UUNCa0pfcE9vZ1lpTG1XQ3ZueHFTMzJkX3d5TThkQlA4cWVCc1FuMHRtRVE4Vm1zT2dOOWRYZG9ZUG1JaGR2N2s0VDNMRWRKRQ?oc=5</link>
-      <description>Source: Google News - AI Higher Education — College Students Taught Themselves How to Use AI. Universities Are Still Catching Up. WIRED</description>
-      <pubDate>Tue, 01 Dec 2026 18:11:12 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:e980646f4933aea85eddd3a66e05a4be2e3218b6b1b2b7add4db08de921cf320</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22generative%20AI%22%20OR%20LLM%29%20%28%22higher%20education%22%20OR%20university%20OR%20college%20OR%20assessment%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Higher Education</source>
-    </item>
-    <item>
-      <title>EducAIte: A safe AI tool for K-12 students built by teachers - PR Newswire</title>
-      <link>https://news.google.com/rss/articles/CBMitgFBVV95cUxNWVpJZG9fN1Vfd194NjZNU0pjQ1JDc1JWWmJFYXZNakVMTDFaZHJ4d3BkRkZiX054SWtQWUFPU1doc2sxeXlKNnU0VmZrMkF2RjY2TjJjck1ydzFMdGNRRnB3SVJtN1pCc242WE1kMFV4YVlvYndCOGNEVVI3X1dYRW5ZSXU2UTh4cTAxZWFHd18xMm92dzgzSXFlam5EOTVhMFFLZWhsN24yQXBsMlN4QW5yTnVjdw?oc=5</link>
-      <description>Source: Google News - AI Schools — EducAIte: A safe AI tool for K-12 students built by teachers PR Newswire</description>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:f9eb2c8c862348f7ce5211594c3bfd08ef782ee471b4fd376db78d90fb5a6541</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20ChatGPT%20OR%20Copilot%29%20%28K-12%20OR%20school%20OR%20classroom%20OR%20teacher%20OR%20curriculum%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Schools</source>
-    </item>
-    <item>
-      <title>SAT Administrator College Board Hit by AI-Assisted Cyberattack Affecting Student Accounts - University Herald</title>
-      <link>https://news.google.com/rss/articles/CBMi4AFBVV95cUxNd3BVYXFiMzNsVlB4QXE2R2pza2FBanRqU0QwZFBrajZKb0o2bkVkNWJxNjcyQ3VWMjhLYkM4b0JVVWNyUkthSmxURm1KRks5N0x6UFIxQmF0aVE1T0g1dW1va3FZZnBvdXdubUhLbzcwOTFfamtDNTg2ekxkQ1BZTUZnSTJ3WVg5bGp4RVdaR003VXQ4ZnVkOXNKZjF6eW1XaWFNMjFaNW53RHJDRlVLR2JGZTd4X2U1UWxXSlVnMVlMZUphcmRkd0diN3Rxa3ladHFmWEFJWnBpOHByVG8zYg?oc=5</link>
-      <description>Source: Google News - AI Education — SAT Administrator College Board Hit by AI-Assisted Cyberattack Affecting Student Accounts University Herald</description>
-      <pubDate>Tue, 01 Dec 2026 13:32:54 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:73e26a9e4520f8825de93dad4dabe1c892620d02d2580888373353ce24cdc621</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
+      <title>Microsoft Pledges to Bake Safety Into Its AI for Schools. Some Observers Want More.</title>
+      <link>https://www.edsurge.com/news/microsoft-pledges-to-bake-safety-into-its-ai-for-schools-some-observers-want-more</link>
+      <description>Source: EdSurge — The tech giant’s safety and privacy commitments come amid nationwide efforts to ban AI in schools.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">urn:sha256:542355c4bba5865f53d0202cff5263d572407f8f6806317c79b4d8698a12b7ef</guid>
+      <source url="https://www.edsurge.com/articles_rss">EdSurge</source>
     </item>
     <item>
       <title>At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”</title>
@@ -184,43 +48,11 @@
       <source url="https://news.mit.edu/rss/topic/artificial-intelligence2">MIT News - Artificial Intelligence</source>
     </item>
     <item>
-      <title>‘Sophisticated’ AI hackers steal info on high school students after cracking College Board — and the timing couldn’t be worse - New York Post</title>
-      <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxOMXktdVhLWUxKZndZQ1JvZk1GSG5iNzRXbWUxWEtVazcwbXJZNjF0ckhEYnlXN1BNZWtVb0FNa0VfY1l4VTlWazFBejhhNHJpZV9JNkJsdF8tekFXbVdSU2pNcUxaYVFUaFhrUFI4TF9vVWdjemRUYnBWbk9rS1N6am9PMENEMjhvQUtvUkRtNWRDNjhFUEVJQmw1SVdWOWZDbmhR?oc=5</link>
-      <description>Source: Google News - AI Schools — ‘Sophisticated’ AI hackers steal info on high school students after cracking College Board — and the timing couldn’t be worse New York Post</description>
-      <pubDate>Mon, 30 Nov 2026 18:42:00 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:5ddd99f4c58641616609e1f09762018ae0c068412c8c8c39dc93b148ef2e0900</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20ChatGPT%20OR%20Copilot%29%20%28K-12%20OR%20school%20OR%20classroom%20OR%20teacher%20OR%20curriculum%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Schools</source>
-    </item>
-    <item>
-      <title>Medical Students Show Conditional Readiness for Teacher-Guided AI in Pathology Education - Bioengineer.org</title>
-      <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxOMzhqUVBMa3BiUkJIVUFPSjBoYTgycXp6bVg3VDViY29QNW82eGxiZi1hVHBTR2I4LVRfTWZESGdZb3g1NWFWdHRlRXFDTVB0QkU4NFlfMlFDSEVBX3ozVk1KSkgwdTdzWm9oVzVMN3lSRnAxbmg4N05NMFcwVGs4UlFXaTBSOVFGU2dnNF81dnpQdDhhM2hab3poa3Rzeno4cWdKcGlZUDFPb2czN1p6amd5VQ?oc=5</link>
-      <description>Source: Google News - AI Schools — Medical Students Show Conditional Readiness for Teacher-Guided AI in Pathology Education Bioengineer.org</description>
-      <pubDate>Mon, 30 Nov 2026 12:49:13 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:c35c0666b4208fe8372b9d83d57ec160accc6006a14ae535269496000831f6c9</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20ChatGPT%20OR%20Copilot%29%20%28K-12%20OR%20school%20OR%20classroom%20OR%20teacher%20OR%20curriculum%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Schools</source>
-    </item>
-    <item>
-      <title>China incorporates students' AI literacy into education quality assessment - China Daily Global Edition</title>
-      <link>https://news.google.com/rss/articles/CBMiggFBVV95cUxQRFp6M2U4WGZOS3V2RnlyenZWSklDVnZfM21CbXYzNzhGZmRVSVNuTmlSdFE1WDY3ckdPZ21fbWt6eVBSYklTLW1NY3czTzV6M3JoaXdTcHlJczJJa3ExYmZkNGprdV9CSmFKdHRxd080c1g2RzJlQUVFUW1BeDI0RXdn?oc=5</link>
-      <description>Source: Google News - AI Education — China incorporates students' AI literacy into education quality assessment China Daily Global Edition</description>
-      <pubDate>Mon, 30 Nov 2026 08:11:51 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:b934de1f709b270d9c4c658e36f9f8b85390e7b89320ee3ecad0064ca161965d</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
-    <item>
       <title>Texas Sports Academy, Tied to AI-Driven Alpha School, is Texas’ Biggest Voucher Recipient So Far</title>
       <link>https://www.the74million.org/article/texas-sports-academy-tied-to-ai-driven-alpha-school-is-texas-biggest-voucher-recipient-so-far</link>
       <description>Source: The 74 — The biggest recipient of Texas’ new school voucher program so far is a sports academy connected to Alpha School, the artificial intelligence-driven private school chain that the state’s education board rejected for a charter school last year. Texas Sports Academy, which calls itself an “elite sports academy built for serious student-athletes,” had received $6.5 million […]</description>
       <pubDate>Thu, 26 Nov 2026 17:30:00 +0000</pubDate>
       <guid isPermaLink="false">urn:sha256:adb5e0660feab328df38b9946b4faa42828f8144b2fc1576bcb13d1951043920</guid>
-      <source url="https://www.the74million.org/feed/">The 74</source>
-    </item>
-    <item>
-      <title>Opinion: 4 Approaches to Keep Students from Offloading Their Thinking to AI</title>
-      <link>https://www.the74million.org/article/4-approaches-to-keep-students-from-offloading-their-thinking-to-ai</link>
-      <description>Source: The 74 — One in 10 American teenagers say they complete all or most of their schoolwork with the help of artificial intelligence chatbots. These are the findings of a recent survey by the Pew Research Center among students aged 13–17. The output generated by AI can be so convincing that teachers are not always able to distinguish […]</description>
-      <pubDate>Wed, 25 Nov 2026 15:30:00 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:d6232fe56e370f66b628f2c684b7b5b622e7ed13ebcdab690907b69f3ab23cf6</guid>
       <source url="https://www.the74million.org/feed/">The 74</source>
     </item>
     <item>
@@ -238,14 +70,6 @@
       <pubDate>Mon, 23 Nov 2026 16:00:00 +0000</pubDate>
       <guid isPermaLink="false">urn:sha256:5be1ac733f2fea15a8ac7f92f34c7ca5fe203ce5045c050f35625f77971680e2</guid>
       <source url="https://www.microsoft.com/en-us/education/blog/feed/">Microsoft Education Blog</source>
-    </item>
-    <item>
-      <title>Google Says Schools Can’t Have Search Without AI. Some Are Finding a Way.</title>
-      <link>https://www.edsurge.com/news/google-says-schools-cant-have-search-without-ai-some-are-finding-a-way</link>
-      <description>Source: EdSurge — Districts and filtering companies were blocking AI search results long before Google’s new policy.</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:9d337243594c856d46e36b1fb2dd08866baade7f50102cb738ed7e01ba95b331</guid>
-      <source url="https://www.edsurge.com/articles_rss">EdSurge</source>
     </item>
   </channel>
 </rss>
