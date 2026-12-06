@@ -5,7 +5,7 @@
     <link>https://jlcloudtea.github.io/ai-education-news/</link>
     <description>Curated AI and Education news for MagicMirror</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 17:59:59 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:05:42 +0000</lastBuildDate>
     <ttl>60</ttl>
     <item>
       <title>Forbes analysis highlights unaided exam gains in a 19-university AI trial - Superpower Daily</title>
@@ -32,30 +32,6 @@
       <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
     </item>
     <item>
-      <title>Mr ChatGPT: Has AI changed education forever? | BBC News - Modern Ghana</title>
-      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fZklXZ1FrWmVfQXRlTzg4LTB3S04zVFhYeUgzLXVJT3p6OWZhejY1WVlxdjJZdFkxTGx5d0ItMUM0UkFRV19hUVJEdVR6VE9FdEFPWVRRdnBUR2s0MGxr0gFcQVVfeXFMTkQ1Yk5kUHNLUEVMN2tMTUpoeEdhQVRuV05hZ3hDTWxZSk1Qd2x5NXNMUkR2Y1BHWkMtU2JIZGNXVWprWmVHZm1UMVRfdWNDSnRZQjhlTTExd1FVMC0?oc=5</link>
-      <description>Source: Google News - AI Education — Mr ChatGPT: Has AI changed education forever? | BBC News Modern Ghana</description>
-      <pubDate>Sat, 05 Dec 2026 12:10:00 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:3d6516ba11c53ce1beccadd6cd4785f7795708d4f36681464f560ff07f670daa</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
-    <item>
-      <title>Karnataka's Rs 200 crore AI University: Should India fix colleges first? - India Today</title>
-      <link>https://news.google.com/rss/articles/CBMi8wFBVV95cUxPc2hvMFVacFNKdDVybGY1cC1jbkhSTnVwU3VRbVk1WE1IRmt6VDNZTFJPYmUwMzJHVEw3YWdIbVlzLWMwRW1jZ3VKYnZ4clVWQzNGMjRaelNCSHpYaEc0S29peHl3SGhfcC1FdDRnS2wzMi05RlU1SDJFVVJwNHhCMkJUc2pLSEFCdVNnWDdqdW15VjZFdkhoa3cxNEV0Rkd1dUVud1B6TWxJMkltMHBrMF9kSzhKY3JXZnRMQVAyTXZHVy03b2ZZYmgzblNqQVFyX3ZEMV9Oc3RkbzA2czdwSFhUcm1Uamo2QWUzQk12VzFoR3fSAfgBQVVfeXFMTTQwU0JvRGhRT3lDb2VBQmw1U1BWVWw5LW5QZzE3Ri1GR3UyOGRqMDY0SGZaNFhobTA5WVk3Vnc0dG9tbkdQbXY3dEhhcS02TVgzaWFnd1pXUEJRcnR2RlJqRl9CV3llSlBCdmRqWVJycVV1TVppbGcyRkhhQktqUlVCd19way1xYjRyMi15NlFrb0lnVkROU3B6dW9GNG5vRlROaDY3Ump3N2x4X29GQ3N1NS1ybHl2X1MySG16dTBDUnFCQWZTSk1lbE9xYXFMVC1JVWs4OUdNZGF1UlhyY19KWWRoY05xdVNnZGtKYWQ2YTNuZWVuOTg?oc=5</link>
-      <description>Source: Google News - AI Higher Education — Karnataka's Rs 200 crore AI University: Should India fix colleges first? India Today</description>
-      <pubDate>Sat, 05 Dec 2026 03:00:00 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:9162694a9f966273d87d1988a59d0e11ad4dcfb02035537cd7f04173a84e122c</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22generative%20AI%22%20OR%20LLM%29%20%28%22higher%20education%22%20OR%20university%20OR%20college%20OR%20assessment%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Higher Education</source>
-    </item>
-    <item>
-      <title>Police investigate claim of AI cheating on South Korean school exams - Chosunbiz</title>
-      <link>https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ0VVTENsM2lFbFJfY1NsRW5OS0RVbkIta28xSmdaUXhFdHVLeFpXVk5YWi1UZnFqWUszcndEOXFLLWZDVWJkV1JRQm1GRnJpYUxOR1hqckhNSWFKVXJhOWVrVjBQaUtwMkxxOGhTTFJ0eXY0bTFNZDdmcnoxSW8wStIBlAFBVV95cUxQLUJPMm85UURmdERmRHBJdU9lZVl0dXFiNlV3X2xsN05oUXQyNGhYVjljZkg2U2Y0UzhFTG5YMzlxTl9pMm01NEd0Z2JJTExQWmVwbUlqSVJQM3RLR1VuRzYwZ19QMmVtZDBpUlAzbjV3NzZENTdSbmhmXzJmQ3V5Q0dzS0xnRkJMZWdFTzNIeEpXbDlN?oc=5</link>
-      <description>Source: Google News - AI Schools — Police investigate claim of AI cheating on South Korean school exams Chosunbiz</description>
-      <pubDate>Sat, 05 Dec 2026 01:54:00 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:3e3829c96415c65a48808f13c11a1f3bf77a93fc9f76e847c45e7cdfdfa4f010</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20ChatGPT%20OR%20Copilot%29%20%28K-12%20OR%20school%20OR%20classroom%20OR%20teacher%20OR%20curriculum%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Schools</source>
-    </item>
-    <item>
       <title>Day Around the Bay: SF Schools Block Google AI Tools on Student Chromebooks - SFist</title>
       <link>https://news.google.com/rss/articles/CBMipwFBVV95cUxPbkFUWXRJS3pHVDJXTHMyNlAzTUxTQkczVDBFZmplX3k0eWFRNTRKWDVQUXBnZWFpV2RVNkxPZXZmdTNvUU9pWEZOaUMtdjVnS19CenozYVUtTU55RXVPSGtteHJZd04wV04xRmdlZ1VhNWw3QlMyb294dU5tOFBXVEJ0Rnk1SWJNbXdQTjN2amxtX2EyNzJyT2oybEhIRndOVFlNNFR1SQ?oc=5</link>
       <description>Source: Google News - AI Education — Day Around the Bay: SF Schools Block Google AI Tools on Student Chromebooks SFist</description>
@@ -78,14 +54,6 @@
       <pubDate>Sat, 05 Dec 2026 00:04:57 +0000</pubDate>
       <guid isPermaLink="false">urn:sha256:7e5e7934027fc226b16c71f34dc391b80f34fe3432a1e59b99061802370e5f23</guid>
       <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
-    <item>
-      <title>Kyungbok University Proactively Blocks AI Cheating... Introduces "Contactless Fair-Assessment Scanners" - 아시아경제</title>
-      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xZEwtX3dwblE0c2lsSHhhVUtoTWgyaTdLRVFTRXFZcnFrVTY2VGZYQzRTUXlLTlF3S1NTSFZuNC1heWtqb3ZuY0dhQm54RHN2MFdxNVhDS2U2T3R5S0ptWEZRRlE?oc=5</link>
-      <description>Source: Google News - AI Higher Education — Kyungbok University Proactively Blocks AI Cheating... Introduces "Contactless Fair-Assessment Scanners" 아시아경제</description>
-      <pubDate>Fri, 04 Dec 2026 23:25:28 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:88bf8b3825d16e91abd74aef81024e8ed6b6bce04fa9c4f11731d78a29abb01d</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22generative%20AI%22%20OR%20LLM%29%20%28%22higher%20education%22%20OR%20university%20OR%20college%20OR%20assessment%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Higher Education</source>
     </item>
     <item>
       <title>Former Ave Maria Preparatory School teacher accused of creating AI-generated child sexual abuse material - Tampa Bay 28</title>
@@ -120,19 +88,51 @@
       <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
     </item>
     <item>
-      <title>Karnataka college students to learn AI from Anthropic: Who is eligible, what will they learn and why it matters? - Education Times</title>
-      <link>https://news.google.com/rss/articles/CBMigAJBVV95cUxPMDhaUVQyU2EteVJFYVg2X0lVTFZXMnByTXFxckhJZkxyclNEN3B1R08zLWFpTlZ2NU9MUmgtR1pXejJKUURRMVJ4WWJ1bXRrR25jSTN1N2otaDh3NkZHZU5GbExESEF2T0VwcVpJTFhRSmNfNVphalllVEVQZUtYeU9jYl9zZms1aFZUTVBSQ2I3RXB4V1loQ0dsX0hvWnpwYW5SazdaTWM1SU5jYUFxT0ZLSk1KMFFJRGY2amEzZWtlZElkdi1KUkJ0TjN5M3ZSak9ZOWptd1k1ZFhNZUthLTRhOC1KRXl0bFY0NVlfLVIzMkZoRk9EcGFkUWIwTk1U?oc=5</link>
-      <description>Source: Google News - AI Higher Education — Karnataka college students to learn AI from Anthropic: Who is eligible, what will they learn and why it matters? Education Times</description>
-      <pubDate>Fri, 04 Dec 2026 05:40:00 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:dc90ec3083292843d8e4699c5526d172eb34f0f3ae1eabab113ce04406801621</guid>
+      <title>The potential risks of generative AI in education - WFAE 90.7</title>
+      <link>https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ0NpUTR1TTRpTXR0WkNFc21QSEFfcDB1RngxOEJXVTNNRUVKcjZQUnZ4ejN0czBZaEtUYk83VkJYeW9Vc3pzQWs5bDZpVlBDdGlFa3FmNXJiN3hEYVNpU3hEelNTZDFIMFBKLWQtX2JES1p6LWJXcmVoQm1GTlhSTmRfVldOeG1nWlZHUE56bzl4WlJaY1ZLRU44LWs1Ti1rZDBXLUt6Z3lzTDJMa2FMak9lSWtzZXpmVFFmMA?oc=5</link>
+      <description>Source: Google News - AI Education — The potential risks of generative AI in education WFAE 90.7</description>
+      <pubDate>Fri, 04 Dec 2026 19:28:00 +0000</pubDate>
+      <guid isPermaLink="false">urn:sha256:80319cd2992afdb179e3dcbb0d0ed2d43409d2e0fae89836ad30e0df2988d02b</guid>
+      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
+    </item>
+    <item>
+      <title>Niagara University president joins Catholic college leaders at Georgetown Summit on AI - niagara-gazette.com</title>
+      <link>https://news.google.com/rss/articles/CBMikAJBVV95cUxNSC1BbWdQOTJCME96M2hCV3BrbTV3UkJjQV9hNFZFckZLY09heXlHT3AwcGlQWkJBOTM5SmRlclpXT3FfNWNBUWtvY0F2c2o3dWRyM3RRekx3aTFoc0t6WkhvMWVGZmpIbE5VdTJyY1EyN0lqX1VQb0hWcTFNdjA1cEs2S3Mxck5GSmtpaENJSkxWTVpNYzJBU2dSVzhjRlR1a1BzLVRNakdLNnFNcGdfb0oyUEhWd1RCWmU5VXkxYTlaWnl5azJpeXAxQU56RWQ2MjAxQ0xwZk9JQU5KcnR0NXFfbkdIN2xOazl6QUlRMDhSLVVualhyaVJobC1BaVNORmhXMU5JOThUa2JuYkY0Mg?oc=5</link>
+      <description>Source: Google News - AI Higher Education — Niagara University president joins Catholic college leaders at Georgetown Summit on AI niagara-gazette.com</description>
+      <pubDate>Fri, 04 Dec 2026 19:00:00 +0000</pubDate>
+      <guid isPermaLink="false">urn:sha256:db4d8ee18d7933f90ec3b3050f7ab3f3718beaa9274757486a652546d2c1e068</guid>
       <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22generative%20AI%22%20OR%20LLM%29%20%28%22higher%20education%22%20OR%20university%20OR%20college%20OR%20assessment%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Higher Education</source>
     </item>
     <item>
-      <title>DUT STUDENTS REPRESENT UNIVERSITY ON PRESIDENTIAL AI LEARNING VISIT TO THE UNITED STATES - Durban University of Technology</title>
-      <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxQY2NwTDAwM3djaF82QzhQY0ltTng4S2ZESUVxNlMwNjlISi01ZUJYSmZBOGpJaWg3Sm1oU2Y5ZmF2eVFsVGVMNW9obk5PQXQyR09OWlQtQ3YteGhPc2pvWk9SUGJCSzdUblVYeXFJNkliaXZZVkxvWkFGSmZNLTV2Q3dwRVpDLUJqYnQ1XzZnZ29oNVV3Uk5FR1Z1dTc3ekd6a3ZZdk4yeE5rUm9zYUVMZg?oc=5</link>
-      <description>Source: Google News - AI Higher Education — DUT STUDENTS REPRESENT UNIVERSITY ON PRESIDENTIAL AI LEARNING VISIT TO THE UNITED STATES Durban University of Technology</description>
-      <pubDate>Fri, 04 Dec 2026 05:33:57 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:6b43f35692b814c780083875907778c4e2f17897c03243694f0e2fe738642720</guid>
+      <title>Lawsuit over student’s alleged AI use at University of Michigan mostly dismissed - MLive.com</title>
+      <link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbFBVdDc4U01UWGFURy1mQm5UYkV1c1pyeWpSaEtDTEFlYmJZQ3JxV1N4QnZ5dTJHM0dtZHFhWkRXVVMyZDdZRjI0cHhaTnJzdG9iYUdrVTZoc1NZbUotZk1Ka1puckJqR2xVV3RaYms0aW9IZ0NvWVNUQ3I0b2hOU1FFZ0xtd2Zub0tHeGYwOGxTN3hYZG9CUE9wYmpSWmRxUzgtTEJ0U296dEJsMU1MV1FvVFJpNXI3R2NILVlxeUM4dm01ODhPZw?oc=5</link>
+      <description>Source: Google News - AI Education — Lawsuit over student’s alleged AI use at University of Michigan mostly dismissed MLive.com</description>
+      <pubDate>Fri, 04 Dec 2026 18:43:00 +0000</pubDate>
+      <guid isPermaLink="false">urn:sha256:25c37090ff3d037995eb6067177e602e86058813e325955dcb76653ce35a1d3a</guid>
+      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
+    </item>
+    <item>
+      <title>Abington student innovation meets Yards Brewing: Explore AI in action on Dec. 17 - The Pennsylvania State University</title>
+      <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxPeWVBQUZDMFlxYWtaanZPdUJQX1g3LU5ScndBRmF6YWctdDBqd3ExV0M4dm5KMDdQdEtEb2xNa1dGS19vamVsZllTQnVyZ2JRWnYyODFOQkQ5Smlsb3NzQzhTdFNnWGthQW12QVc4LXVsc3FxWXJXd2p0WGJKaEdZcGplMTM0ZVNkWUpUSUlqZzNKOVVDVXU2b1ZFMDJMWUV6T0hKNTdVN1JBeEh2MjljT1lR?oc=5</link>
+      <description>Source: Google News - AI Education — Abington student innovation meets Yards Brewing: Explore AI in action on Dec. 17 The Pennsylvania State University</description>
+      <pubDate>Fri, 04 Dec 2026 16:46:05 +0000</pubDate>
+      <guid isPermaLink="false">urn:sha256:149dfee05455ad5e2070e79bed8a436e1657419823364268735bace96ad91a8e</guid>
+      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
+    </item>
+    <item>
+      <title>The great AI risk for universities is institutional paralysis - University World News</title>
+      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE9hOVNyQnctaWRiLXRBRjVvUnVkV2dLdXhkX1NzVHBJOURLMjJERVExWkdpbmh0TXVMWWJLMkIzQ2hjbTlHQnduaTJVU3poakE0UFRIbnFqVXprUm5XaENFelYwV1F0ekM3U0hVNnFzai1VQ25O?oc=5</link>
+      <description>Source: Google News - AI Education — The great AI risk for universities is institutional paralysis University World News</description>
+      <pubDate>Fri, 04 Dec 2026 12:33:10 +0000</pubDate>
+      <guid isPermaLink="false">urn:sha256:bb92a5d0c25388d891791abd464d1f50a713e336f9c684d4260a49981ebfab52</guid>
+      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
+    </item>
+    <item>
+      <title>Chula President Brings Thai Perspective to APEC Panel on Higher Education and AI - Yahoo Finance Singapore</title>
+      <link>https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmxVZWs2Yl9tZjdyS1ZLbVVTNDNsWU90amZTZWJPUDhnOWZvODI2VkoxTHJFZDhmSjBQMThnbkNDaXFQeGFVTW8ybjNBUVBmZkc3QkVMbjRQWi1hYXRoR0g4SlV1WUZpZ0p4N0VFU1lMYVI0eG1XVlk1SVFucG9hWHVSbWE0THA1SXJwdlNkNmFUdw?oc=5</link>
+      <description>Source: Google News - AI Higher Education — Chula President Brings Thai Perspective to APEC Panel on Higher Education and AI Yahoo Finance Singapore</description>
+      <pubDate>Fri, 04 Dec 2026 04:34:00 +0000</pubDate>
+      <guid isPermaLink="false">urn:sha256:a76a899e1a5592b27a3633ab5e966aca90d79892389b1e1a4e2e9e710cd36809</guid>
       <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22generative%20AI%22%20OR%20LLM%29%20%28%22higher%20education%22%20OR%20university%20OR%20college%20OR%20assessment%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Higher Education</source>
     </item>
     <item>
