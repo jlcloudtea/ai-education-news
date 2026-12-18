@@ -5,128 +5,8 @@
     <link>https://jlcloudtea.github.io/ai-education-news/</link>
     <description>Curated AI and Education news for MagicMirror</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:53:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:55:29 +0000</lastBuildDate>
     <ttl>60</ttl>
-    <item>
-      <title>Love of learning or means to a living? Universities navigate changing school-to-work pathways in the age of AI - CNA</title>
-      <link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxORkYxVkhuRnB4MmlvM0VLcEdLVmdHUElPVzNiVUxhUUk3LVFZMHNKS21fQ3NjQmU5MGx5bC1lOE52V0FTQlMxa2FmV3Z3VFB1U1lkTVdwSGNiY3lUbFBjaXJVdWtNR1Z1aW9CdmVYVi1CekNQczMtRF9xRC1RRTVDN2pnVFEwTWpPYy1CSjBlQzNJTTFLV2VzYWNpN2w5aVB3TXFqTjBicTk?oc=5</link>
-      <description>Source: Google News - AI Schools — Love of learning or means to a living? Universities navigate changing school-to-work pathways in the age of AI CNA</description>
-      <pubDate>Fri, 18 Dec 2026 13:30:00 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:b7504d42c5a0261f442c58fe7e219ef0be7283d61222044ca02bc5ff3471cb77</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20ChatGPT%20OR%20Copilot%29%20%28K-12%20OR%20school%20OR%20classroom%20OR%20teacher%20OR%20curriculum%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Schools</source>
-    </item>
-    <item>
-      <title>From Financial Recovery to Dementia Detection, Universal Ai University Opens Dedicated Classroom for Student-Led AI Development - Prittle Prattle News</title>
-      <link>https://news.google.com/rss/articles/CBMixgFBVV95cUxQNkVmTEM5V0Yzb3VsaG1wVk9mRjRzZzVjTV9xNUxOVHJBQ0w3SktaTEFxejVtcFc0QXFEc1lBRG02R2lpeDlILXc0RlRzUjB4YXl2QUNhLTBGYi1JQUF4SnFINUdWSm5xVTgyd2JrdFAtY3pQSV9aWmNBN3JIdGVNUS1iWjJWVTA0a2l1cXVQenV1dzR0MUtSRmFWSUxxUXE4eFdIS2l6Y0licVVvbmdtMEdpYThXMjQtZDdlWl92WXNfaW9ucXc?oc=5</link>
-      <description>Source: Google News - AI Schools — From Financial Recovery to Dementia Detection, Universal Ai University Opens Dedicated Classroom for Student-Led AI Development Prittle Prattle News</description>
-      <pubDate>Fri, 18 Dec 2026 12:20:17 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:7ad128cb5704ca45e6b78156ab23108f54b23acc2fb5273f490ea7afcc376516</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20ChatGPT%20OR%20Copilot%29%20%28K-12%20OR%20school%20OR%20classroom%20OR%20teacher%20OR%20curriculum%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Schools</source>
-    </item>
-    <item>
-      <title>Ursinus Brings National Conversation About AI and Higher Education to Campus - PHILADELPHIA.Today</title>
-      <link>https://news.google.com/rss/articles/CBMiigFBVV95cUxNQTkxaXl3WVRybW82REExSTMzUDlaSE5PbVdtV0JnM1dPU0VPdkJBNmUzbkJxSHE1SlhrbTJGd0w4dk0zTHp3NGQ2MFpDX19hTTRBWk9ocDJrTjJ5S0UwWkxHWkdvYkFVRHpJcHBoQ2xPNjEydnNGdlBEVXBmZVNCYjZScWRlVEVKbGc?oc=5</link>
-      <description>Source: Google News - AI Education — Ursinus Brings National Conversation About AI and Higher Education to Campus PHILADELPHIA.Today</description>
-      <pubDate>Fri, 18 Dec 2026 10:17:24 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:307ebe89777b42c4e532ae583fa8e9916ecc5c47afee27e5427c28535dc1aa44</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
-    <item>
-      <title>UAE rolls out AI curriculum, targets 2,000 Emiratis for private teaching jobs - ET Education</title>
-      <link>https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeGJYYWhRb2dUYTI4dG1YdW1ncXU2VWtJMTBxS01xMmJ2Y0pMTHZ0bC1ZQVFBbGJpMHdrNVNxMEtrdUg0SGNRTVB4RUZGUjJSMDdwOU5oMHc3WF9zM3otYmVtc2dTaE1QNDdBYjFYaTdVTTFSY0o3cU5CbUdxQnQyLVBXWm8xbFRPb0dLcHEyeWlwMmR4YTROcVRsTkxzckpDSlFGSDZzZDNtb0NQWmxCWU5MVmpWaTJ2QkpjOHhQRnptMTV3TzB0MnpDNm9oTHhfN0w0Mm5aZHpyTFgwREUxeEp4cVJqZ9IB6wFBVV95cUxQYmQzX0VQZXhnc1h1NlA4aWdPcjdaYUJSY2JrbXh0VUhaUHhkS3I5cFRwQVJKNERHMGItdHByUXk1Wk85aFJlb2F0bkJEaTFCTi1qOXh1RnhodzNjenczRmx6ZkFKcW9WVF9vYzVZc3RBX0NmNVU1eW1PZkNVdzhJYkI5bDd3N1lMVWFvekJHYnp6RUxlM01WVGFTVDROai1HQTYzTDF0bVVrSUxtdGRiTUhPb29uOG54d2J2ZzZGNmVBcjJHdHkzOThtbkJGQ3VOM2lnT2UxcFNKZW80dnk0YUllRDRUcThIdHd3?oc=5</link>
-      <description>Source: Google News - AI Schools — UAE rolls out AI curriculum, targets 2,000 Emiratis for private teaching jobs ET Education</description>
-      <pubDate>Fri, 18 Dec 2026 09:38:00 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:24f8467eb1793f7e7c6e76472729c64955607b8e1ec992a80f9c447866b0b41b</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20ChatGPT%20OR%20Copilot%29%20%28K-12%20OR%20school%20OR%20classroom%20OR%20teacher%20OR%20curriculum%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Schools</source>
-    </item>
-    <item>
-      <title>Universal Ai University Inaugurates Dedicated AI Classroom To Offer Hands-On Learning In Llms, Multi-Agent AI Systems And Machine Learning. - TRIPURA STAR NEWS</title>
-      <link>https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbzhIQ1d4WUFoN3E4enB4bjhTazB4QjZOUzl6UUJNUHNFcUE4WDJycHlNM0ZJdkxJSzNZMmFsNGRsZ050QzhmQ3UtZGphektlZ21PZk9yOTB4azkxSC1KNFhvNk1Xb3hoWWMwRHZSaTYxUGZJcEx2d1FIM3VQMnJTS3dRY2NOVmRuZXlOZDRPMWRkMVhUUEhfQ2VITXp0Y2ZTcEVCeVREb0JUMGNaNHowVFhWX3ZZWXlBSjZ1NndkSU1yUUFLMGJ1VDFxS05BZEpxelZCYjFmY245dlpjZmlRSGF5M0U2SGxPdjFVNHpFd2FJSzVjNUZNYXI0bk0waVU?oc=5</link>
-      <description>Source: Google News - AI Higher Education — Universal Ai University Inaugurates Dedicated AI Classroom To Offer Hands-On Learning In Llms, Multi-Agent AI Systems And Machine Learning. TRIPURA STAR NEWS</description>
-      <pubDate>Fri, 18 Dec 2026 08:30:09 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:5cedf67005cb4a14cd8449680841efdebc05e020ab7e16b0eb4fc749fddc97f7</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22generative%20AI%22%20OR%20LLM%29%20%28%22higher%20education%22%20OR%20university%20OR%20college%20OR%20assessment%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Higher Education</source>
-    </item>
-    <item>
-      <title>From Rutgers to Pittsburgh university, teachers push back against AI takeover of classrooms - ThePrint</title>
-      <link>https://news.google.com/rss/articles/CBMifkFVX3lxTE1BMm1qMFM3azZscDMwWUIxaE1JVXg3V2Fic2lkc21HNGgtOHBuVEJVeDlTaG1abHVibkctVjYwQ2dpR0toRkR3X2ctNE5lN3E1emRpUWRHQXIzNUpBclM2NVhzOWxxWmk4My1pOWNGdWFCVUc0M2g3WnZZR0ZrQdIBgwFBVV95cUxQbDN5MGhKcmRfUk5ZQUdaYk5Ca3JYM2wwWnFUUU11OFNONzVjbnA2R2VCaWRKdjBNOW9EWnVHeFdNYS1FdzJPRmNEVXdRTkZxTDFvUm5ObGtEYV95UFpNcVJpZGVrU2NuMlNJU1hFaXVhTmNlV1lwMUl3NTdCaXZmZDdDMA?oc=5</link>
-      <description>Source: Google News - AI Higher Education — From Rutgers to Pittsburgh university, teachers push back against AI takeover of classrooms ThePrint</description>
-      <pubDate>Fri, 18 Dec 2026 07:02:49 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:6d82946fccd97b58a0bcd821cc088fb4176f70d4f6c200df1b531b7103fdc221</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22generative%20AI%22%20OR%20LLM%29%20%28%22higher%20education%22%20OR%20university%20OR%20college%20OR%20assessment%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Higher Education</source>
-    </item>
-    <item>
-      <title>83% Of College Teachers Use AI, Only 6% Receive Institutional Training: Report - BW Education</title>
-      <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeW42WUo3QTFHS0VXSm1xdEhTa2RrV0R2c3poNF85OXp4N0hhQlA3N2doeEloSlFQWVpsdkJiZjFNU1dESElLYlV5WFhnY0h3X2hMUXpfZ0hCSVNCaDlJbW9Ma2RQOFJpelBGR1NoX29JQXZ6bmJDelRuT1l3blJyNUtZcHE0MXRzczZ3QlBnTE9IUGR0VGV1WjlvTV9mb1djRHE3NXBEckFpYjBKcDBMWmI3VE1yTnZQ?oc=5</link>
-      <description>Source: Google News - AI Higher Education — 83% Of College Teachers Use AI, Only 6% Receive Institutional Training: Report BW Education</description>
-      <pubDate>Fri, 18 Dec 2026 05:30:42 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:2292f427f184d22ca495583c663cac9c143a14cce72b60b7a6cb66ce75409308</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22generative%20AI%22%20OR%20LLM%29%20%28%22higher%20education%22%20OR%20university%20OR%20college%20OR%20assessment%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Higher Education</source>
-    </item>
-    <item>
-      <title>Springfield educators voice concern with AI in classrooms at school committee meeting - Western Mass News</title>
-      <link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxObEEyeXh2d2dGQVFyeTV6ZjJLNWhBXzNXZE9adEVVQzJ2ZVpzeGpQdU82VkVtYlRVQ1pENnA0YXBhSVJJZmZCUVZGZFFRQV9YUmlOUnJZeWhwMFRzYVJlbG5peVZpY2xsUFJnQzRFc3k0THFhRDE4OXV2N1NXS1czaXdmTUZVWnJRcnFhX1lKVjRVR0g3LWhpYXF0TjM1SnBTcmEwNTEzMlQtNGc1Q0RkY0dGcnBmbUVCMUpEZzgxbFQ?oc=5</link>
-      <description>Source: Google News - AI Education — Springfield educators voice concern with AI in classrooms at school committee meeting Western Mass News</description>
-      <pubDate>Fri, 18 Dec 2026 04:03:00 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:42ffbd86d0c5cda9d0810ac1db330492f5ef96207b6401c52ac3b3c2934338fb</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
-    <item>
-      <title>Radboud University sets AI rules for student assessment | ETIH EdTech News - EdTech Innovation Hub</title>
-      <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxQNEtIM0JWeDQ4aElPdjRGeXI3b3VuU0VVMDJDUFhTSUhVUEVVeUdZUERSOGppT2tFTmJMRTBSV05PSlNGTjEwTXFaRVRhLVM5S1BibXpXYWxHbGMtR0lqTzE4WU5GWnd4TS1mVm1iTkxMRU92ZzB1R3RZVnN4WmlZTi12VUVhTnNSN1ZPUGZKT01iamtZOGpxMlhhNHlaa0FnV3ViNm1ZUmtLYzFaWXlRV2FR?oc=5</link>
-      <description>Source: Google News - AI Education — Radboud University sets AI rules for student assessment | ETIH EdTech News EdTech Innovation Hub</description>
-      <pubDate>Fri, 18 Dec 2026 00:19:55 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:08b3f99462aef006341103b2bbfa200db835e888ccbb0cfa5bb87d9dd84229e0</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
-    <item>
-      <title>AI and academic labour: more work for Mentor? - Times Higher Education</title>
-      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxNbjduTGlOMWhQT0d0MHc5blZZOElMdERBbnJsOVljd1ZfN3EwZ3RPekFZdEFGN1dGRk5oUmRZcVRlX09TbTM3VV9pYTlSWkpIcUI4Xy1jSVh5cUVTY2tQZG1uTjRJMDdGdmFlanBaZHJyQ2lHSGJ3c3hXS1RRS2wtMklvMFZfcGtFS3F1SQ?oc=5</link>
-      <description>Source: Google News - AI Education — AI and academic labour: more work for Mentor? Times Higher Education</description>
-      <pubDate>Fri, 18 Dec 2026 00:17:04 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:2a1c0b6cdc42ec28b587ca80926c7190408d0e89d3a7fc734d93ed7a16550699</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
-    <item>
-      <title>Notre Dame Law School and OpenAI host discussion on what it means for AI to benefit humanity - University of Notre Dame</title>
-      <link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS0JFd2tmdF9PNjMwN2JteTZOT2ctSlVXdWVfdWp4RG5ZRzlORy1aSlNsbHdtOXBYUEoxNkxseDJPUVhzckloc0Fud3Z1dWpRQmVLRUZNR1pfSjZyQXY1ZkRYcWNZZGZKeUtWNVlFcU5RWldLUlctdS1aTWVHVEVGZ212aS0yQ2dtZlh0bDJ2aklubVo4SmNKVHNqdlMtU3lWZ0s0bkVVTVNmX2JRVVNOb29jczFDcWdQUjFxX2o2MzR6VHVlbG1ONQ?oc=5</link>
-      <description>Source: Google News - AI Education — Notre Dame Law School and OpenAI host discussion on what it means for AI to benefit humanity University of Notre Dame</description>
-      <pubDate>Thu, 17 Dec 2026 21:00:00 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:bf72c1c01b0fa1b892e977b6fb71e3d04bfac297bed3b509bd4271f111eec83e</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
-    <item>
-      <title>NYC schools roll out AI literacy classes as students lean on generative tools for homework. Is it enough? - Chalkbeat</title>
-      <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxNbTFuOHIzQkRkcFMtd240YlJtaUplTUVYS2JZVmRXMWE1YnZKSmRjdWIwaEtxQzkyREQ5alpKRjRMX0RIUXN2RnNuNVlWX1R1VVRORnpoMFh1ckdmVE5zSkR0U3VNSHBkVU9VSFNjS2MyRlNxbGxQWWV0NEFlbE9HRGxGM1NHSTYzUnljeFpQSDE3VFZJYVh1dXlWY0dOR3lNTVpRX1F3?oc=5</link>
-      <description>Source: Google News - AI Education — NYC schools roll out AI literacy classes as students lean on generative tools for homework. Is it enough? Chalkbeat</description>
-      <pubDate>Thu, 17 Dec 2026 18:38:00 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:1d79059046b4a106e2f4ee94d880ce8541268e7d555ead7bd4c8ce05673b137f</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
-    <item>
-      <title>Professor-student team presents on AI platform they created at national nursing conference - College of Saint Benedict and Saint John's University</title>
-      <link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY3VhMURGNlU5NmZZaUdYdDV0Q1pIY0lCWlE3dDVaWEJRVzdHQ2VCQ2RwY0phSGY4eGFSRHREdUpoSEtrTENIZTFlVWlDekJUd0JmemQ4LXBnMFFpU3dMamJDZWhHTUpxYXcyVFhYd3I1Y1JhejJfa3NURW1wMnpscEFyeThwYXl2OUpDYWQ5aEFWa2F4ODZjZ2did0JhQXQ4LWdxT1pzdFZ1dTQyeDdMRWNDMUpsbVpOV2hr?oc=5</link>
-      <description>Source: Google News - AI Education — Professor-student team presents on AI platform they created at national nursing conference College of Saint Benedict and Saint John's University</description>
-      <pubDate>Thu, 17 Dec 2026 16:28:02 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:6eaffc12b51607a7365cf43e5855f4c444bfd3bfec1972b9dfbcae7ce0c590bc</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
-    <item>
-      <title>Teacher AI tools costing $4 a student lifted middle school math scores - MLQ.ai</title>
-      <link>https://news.google.com/rss/articles/CBMilAFBVV95cUxOTk5oYjhKYTBNOENRRGF2eElfZXBjbUhGOVJDNm1LaFJlNURwOUlLcFp6WEZaeUpBNkpkcTdQWTV2b2JtU1dtVjg0Njd6QVRkc3EzRmJybm1oOTJLcWJySTJVdWR1UDU2TU96TUh6Q21jeUN3X0JfbWhabHY1SmU2UWVHYUdtenRBeW8xYV9QTXRfY3Zh?oc=5</link>
-      <description>Source: Google News - AI Schools — Teacher AI tools costing $4 a student lifted middle school math scores MLQ.ai</description>
-      <pubDate>Thu, 17 Dec 2026 09:39:51 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:2100312a8084f1fe593819b91dac649334244b22bafb66689ba313a58eb190c4</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20ChatGPT%20OR%20Copilot%29%20%28K-12%20OR%20school%20OR%20classroom%20OR%20teacher%20OR%20curriculum%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Schools</source>
-    </item>
-    <item>
-      <title>Schools spent less than $4 per student on AI for teachers. Middle school math scores jumped - Fortune</title>
-      <link>https://news.google.com/rss/articles/CBMijwFBVV95cUxNeWRLcGY5T2dGTnJmSFEyMUwwQzBJSXdGdTR2aXhaMElUekJHMUJzOHJmem1zWXlKaW9zOGhtLXRPUUVXa3BVc0dUU0NOVEtZeWhHaHdzblBVT0gyNGdrZ3ZSazNYODVlNGZQUF84SENkUDVXMEFjSzdfeXNoTDZYRGNWMkd6VjRvNVNULW1KRQ?oc=5</link>
-      <description>Source: Google News - AI Education — Schools spent less than $4 per student on AI for teachers. Middle school math scores jumped Fortune</description>
-      <pubDate>Thu, 17 Dec 2026 08:20:00 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:aa7383bf2c4193cdcd96c015a25c5b47fa342ff3a4208313713ed2313b6a808f</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
-    </item>
     <item>
       <title>Google to Pay $1 Billion, Let Parents and Schools Turn Off AI in Search</title>
       <link>https://www.the74million.org/article/google-to-pay-1-billion-let-parents-and-schools-turn-off-ai-in-search</link>
@@ -222,6 +102,14 @@
       <pubDate>Wed, 09 Dec 2026 16:45:29 +0000</pubDate>
       <guid isPermaLink="false">urn:sha256:451bf57e5a85559b70eb945452e7d90ec57159be61863dbdebe013e53eae93e6</guid>
       <source url="https://www.microsoft.com/en-us/education/blog/feed/">Microsoft Education Blog</source>
+    </item>
+    <item>
+      <title>A better way to identify unknown molecules</title>
+      <link>https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209</link>
+      <description>Source: MIT News - Artificial Intelligence — The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.</description>
+      <pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate>
+      <guid isPermaLink="false">urn:sha256:3216db47d4e571fe01c20e4ed0cdb24ee66538c859d20c9371e297ed1b20e29d</guid>
+      <source url="https://news.mit.edu/rss/topic/artificial-intelligence2">MIT News - Artificial Intelligence</source>
     </item>
     <item>
       <title>Designing deep-learning models that require less memory and power when deployed</title>
