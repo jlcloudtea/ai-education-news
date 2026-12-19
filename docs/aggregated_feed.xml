@@ -5,8 +5,16 @@
     <link>https://jlcloudtea.github.io/ai-education-news/</link>
     <description>Curated AI and Education news for MagicMirror</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 14:11:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 18:27:15 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Meet Noah Shinn: The 24-year-old college dropout whose viral AI assistant is taking on Meta’s Muse - Fortune</title>
+      <link>https://news.google.com/rss/articles/CBMi7gFBVV95cUxQamxJcFhPQ3BfNWVsbzgzeFhNQnY0VXNJV284TzQwc1lGRmtNek9tbG9NVmlWSDBIZGRtWnEwdlJiRE5PMEsyaExWcy1FUnNRUkk5T25xVDloemMwYVNwX0UtM2w2TDdFYnZzMTd3MkN5OEFOVlcxekY0dzNFdHZHWHV5WWNMTmpVeGprUUpNWGN1VVpmSFZxQkJqdUJoUlVDcW5vUlB3QVphNGViTmg3b0w1R1RhaXpwaV9PTHZxZU1abjVSTTJ6bnpqZjBoa0ZfbzFYbm9rWHRtT2hidE1tTUNjaGk5TmRuVVBXa2lB?oc=5</link>
+      <description>Source: Google News - AI Higher Education — Meet Noah Shinn: The 24-year-old college dropout whose viral AI assistant is taking on Meta’s Muse Fortune</description>
+      <pubDate>Sat, 19 Dec 2026 14:24:00 +0000</pubDate>
+      <guid isPermaLink="false">urn:sha256:f9e3f2030601f0c118a7dceeabe8eff9e83917f05f44b6573263c92ffb40f37d</guid>
+      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22generative%20AI%22%20OR%20LLM%29%20%28%22higher%20education%22%20OR%20university%20OR%20college%20OR%20assessment%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Higher Education</source>
+    </item>
     <item>
       <title>Estonia's national school curriculum now integrated into ChatGPT - ERR</title>
       <link>https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFFkVlFXZUU4RFczbld3V2pPN1NGWVpWRThXUE01S2NEcndfcjRtREhMOE9DMDMxYnF2ZGpXbTlGV3h2YXVMTDVQdlVjQ0U5NVVLTVQ2aFBqVmNnc2lCUG1aOU51WW4tRmpUTFNERjNhaFpvWnNlR1N4Ukh6QXpQUmFBMEdxVmN4cWo4UkxldjRIRG4wZFp5NWZIcw?oc=5</link>
@@ -62,14 +70,6 @@
       <pubDate>Fri, 18 Dec 2026 19:30:00 +0000</pubDate>
       <guid isPermaLink="false">urn:sha256:762bfcfec80f2979af8375454049797916ba8cbffa6fb6d6098cbc60c81d3719</guid>
       <source url="https://www.the74million.org/feed/">The 74</source>
-    </item>
-    <item>
-      <title>Universal AI University Inaugurates Dedicated AI Classroom To Offer Hands-On Learning In Llms, Multi-Agent AI Systems And Machine Learning. - TRIPURA STAR NEWS</title>
-      <link>https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbzhIQ1d4WUFoN3E4enB4bjhTazB4QjZOUzl6UUJNUHNFcUE4WDJycHlNM0ZJdkxJSzNZMmFsNGRsZ050QzhmQ3UtZGphektlZ21PZk9yOTB4azkxSC1KNFhvNk1Xb3hoWWMwRHZSaTYxUGZJcEx2d1FIM3VQMnJTS3dRY2NOVmRuZXlOZDRPMWRkMVhUUEhfQ2VITXp0Y2ZTcEVCeVREb0JUMGNaNHowVFhWX3ZZWXlBSjZ1NndkSU1yUUFLMGJ1VDFxS05BZEpxelZCYjFmY245dlpjZmlRSGF5M0U2SGxPdjFVNHpFd2FJSzVjNUZNYXI0bk0waVU?oc=5</link>
-      <description>Source: Google News - AI Schools — Universal AI University Inaugurates Dedicated AI Classroom To Offer Hands-On Learning In Llms, Multi-Agent AI Systems And Machine Learning. TRIPURA STAR NEWS</description>
-      <pubDate>Fri, 18 Dec 2026 08:30:09 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:5cedf67005cb4a14cd8449680841efdebc05e020ab7e16b0eb4fc749fddc97f7</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20ChatGPT%20OR%20Copilot%29%20%28K-12%20OR%20school%20OR%20classroom%20OR%20teacher%20OR%20curriculum%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Schools</source>
     </item>
     <item>
       <title>Springfield educators voice concern with AI in classrooms at school committee meeting - Western Mass News</title>
