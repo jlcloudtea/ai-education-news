@@ -5,7 +5,7 @@
     <link>https://jlcloudtea.github.io/ai-education-news/</link>
     <description>Curated AI and Education news for MagicMirror</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 18:23:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:24:19 +0000</lastBuildDate>
     <ttl>60</ttl>
     <item>
       <title>UNESCO puts curriculum, AI, teacher development in focus - The Standard</title>
@@ -22,14 +22,6 @@
       <pubDate>Sun, 20 Dec 2026 13:55:00 +0000</pubDate>
       <guid isPermaLink="false">urn:sha256:16a821154f4ddaf571046d1de2e6ef6672dae9776180b9a3ac9bc82a57212c9f</guid>
       <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22generative%20AI%22%20OR%20LLM%29%20%28%22higher%20education%22%20OR%20university%20OR%20college%20OR%20assessment%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Higher Education</source>
-    </item>
-    <item>
-      <title>New York City Public Schools banning AI use through middle school starting this year - ABC News - Breaking News, Latest News and Videos</title>
-      <link>https://news.google.com/rss/articles/CBMinAFBVV95cUxPQVFUVERKNGMyTDlwWUQ2Z29SYldYc1pyRHZvZHNFXzhsRFVROWE2T05vZ3lfLUE3Nm5tYWtxbU9fZVhIMUNXWFZ0aktrTHBUNHlFQll2QW94ZGdBbWFUT0tUcElMT1NMb2VkNDM3NkN4ZGYtb3E0eThhVHhsbkZkZEJLM2RSM2d1M3piNThHQWp4QzRDZjJfdl9qM0nSAaIBQVVfeXFMTl9KZ3YzOW9vdV9PcWhjTmV6bDZxTjZZYmRtZmNKdXRaenlXbEhETXZrRXVPdFJFZFNlcUM3WTZwRl9KS3VMWndXZS04NW53Vy1rUlFiWlkyRThhamNiVEg5bEdrOFBGYXFpelNnRUtLN2hLUWxxZjZoekhueHRjLUJ4aVJrNEFqSWtDUnNTVDlJSkxXM043R1lDbFdBME13ZHJ3?oc=5</link>
-      <description>Source: Google News - AI Education — New York City Public Schools banning AI use through middle school starting this year ABC News - Breaking News, Latest News and Videos</description>
-      <pubDate>Sun, 20 Dec 2026 09:45:25 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:56fe8ccf4656ba013466d9877cc8fd77a02693e60499c8ab6116204adf7416f5</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
     </item>
     <item>
       <title>The AI Tutor Has Entered the Classroom - South Asian Herald</title>
@@ -50,10 +42,10 @@
     <item>
       <title>How Is Artificial Intelligence Changing My Classroom as a Teacher? - Notre Dame de Namur University</title>
       <link>https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWs2cndrSEI1bXR5YlE1aEJXUERKajVtamdYemhqWWM1Y2Q2RXlfM3BaY3JuQVhVN2JkRTJKV2FLWGhZS1hEeGtrXzRQVS1HN3NxWHQtX25zU182d24zZE9GcEg0cHF2VFlhZ0licGF5dUlDS2NDand4bHVrX2JkMTlsbw?oc=5</link>
-      <description>Source: Google News - AI Education — How Is Artificial Intelligence Changing My Classroom as a Teacher? Notre Dame de Namur University</description>
+      <description>Source: Google News - AI Schools — How Is Artificial Intelligence Changing My Classroom as a Teacher? Notre Dame de Namur University</description>
       <pubDate>Sun, 20 Dec 2026 01:47:46 +0000</pubDate>
       <guid isPermaLink="false">urn:sha256:e27e74aba9bcbafe5c15eb02e9cb84beb1bc8ac01a0fbd46bf6fd8d92623b2aa</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
+      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20ChatGPT%20OR%20Copilot%29%20%28K-12%20OR%20school%20OR%20classroom%20OR%20teacher%20OR%20curriculum%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Schools</source>
     </item>
     <item>
       <title>Former Quinnipiac University student accused of creating AI images of gunman due in court Friday - WTNH.com</title>
@@ -80,12 +72,12 @@
       <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
     </item>
     <item>
-      <title>Calliope, Cambridge Explore AI’s Role in English Language Learning and Assessment - Morocco World News</title>
-      <link>https://news.google.com/rss/articles/CBMixwFBVV95cUxQUk05QkRTNHVMNlk0SXFuRm54QkVTUTZuMEZYN1N5djFMbjg4WTdUMURJQTY1U3dEVzJQTHo5bWl6d0p4c1ZNLXZjc3AzR0xwOWJIaWZWeTNsU3Ffb3owVXlHSERrOU45QlBjZ3dic3NKeXNaVlVJelJJaHRXWjdJNjBEaWo4Ql84MUhRVVJLUWcyc244eUc2SGNoRW5nRXBYTmdiMVk1ZDBMUnkwR0U5emFZV2pnaS02XzNZaktPNXVjTU5fUDlB?oc=5</link>
-      <description>Source: Google News - AI Higher Education — Calliope, Cambridge Explore AI’s Role in English Language Learning and Assessment Morocco World News</description>
-      <pubDate>Sat, 19 Dec 2026 18:49:22 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:39792713008f2594bd152be169c7423f0645dae113b559366e3b68142c9c7ace</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22generative%20AI%22%20OR%20LLM%29%20%28%22higher%20education%22%20OR%20university%20OR%20college%20OR%20assessment%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Higher Education</source>
+      <title>New York City Public Schools banning AI use through middle school starting this year - ABC News - Breaking News, Latest News and Videos</title>
+      <link>https://news.google.com/rss/articles/CBMinAFBVV95cUxPQVFUVERKNGMyTDlwWUQ2Z29SYldYc1pyRHZvZHNFXzhsRFVROWE2T05vZ3lfLUE3Nm5tYWtxbU9fZVhIMUNXWFZ0aktrTHBUNHlFQll2QW94ZGdBbWFUT0tUcElMT1NMb2VkNDM3NkN4ZGYtb3E0eThhVHhsbkZkZEJLM2RSM2d1M3piNThHQWp4QzRDZjJfdl9qM0nSAaIBQVVfeXFMTl9KZ3YzOW9vdV9PcWhjTmV6bDZxTjZZYmRtZmNKdXRaenlXbEhETXZrRXVPdFJFZFNlcUM3WTZwRl9KS3VMWndXZS04NW53Vy1rUlFiWlkyRThhamNiVEg5bEdrOFBGYXFpelNnRUtLN2hLUWxxZjZoekhueHRjLUJ4aVJrNEFqSWtDUnNTVDlJSkxXM043R1lDbFdBME13ZHJ3?oc=5</link>
+      <description>Source: Google News - AI Education — New York City Public Schools banning AI use through middle school starting this year ABC News - Breaking News, Latest News and Videos</description>
+      <pubDate>Sat, 19 Dec 2026 20:18:35 +0000</pubDate>
+      <guid isPermaLink="false">urn:sha256:56fe8ccf4656ba013466d9877cc8fd77a02693e60499c8ab6116204adf7416f5</guid>
+      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
     </item>
     <item>
       <title>Meet Noah Shinn: The 24-year-old college dropout whose viral AI assistant is taking on Meta’s Muse - Fortune</title>
@@ -94,6 +86,14 @@
       <pubDate>Sat, 19 Dec 2026 14:24:00 +0000</pubDate>
       <guid isPermaLink="false">urn:sha256:f9e3f2030601f0c118a7dceeabe8eff9e83917f05f44b6573263c92ffb40f37d</guid>
       <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22generative%20AI%22%20OR%20LLM%29%20%28%22higher%20education%22%20OR%20university%20OR%20college%20OR%20assessment%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Higher Education</source>
+    </item>
+    <item>
+      <title>Estonia's national school curriculum now integrated into ChatGPT - ERR</title>
+      <link>https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFFkVlFXZUU4RFczbld3V2pPN1NGWVpWRThXUE01S2NEcndfcjRtREhMOE9DMDMxYnF2ZGpXbTlGV3h2YXVMTDVQdlVjQ0U5NVVLTVQ2aFBqVmNnc2lCUG1aOU51WW4tRmpUTFNERjNhaFpvWnNlR1N4Ukh6QXpQUmFBMEdxVmN4cWo4UkxldjRIRG4wZFp5NWZIcw?oc=5</link>
+      <description>Source: Google News - AI Schools — Estonia's national school curriculum now integrated into ChatGPT ERR</description>
+      <pubDate>Sat, 19 Dec 2026 13:17:00 +0000</pubDate>
+      <guid isPermaLink="false">urn:sha256:a42519facd380d21488e69c4a45b1be134341e2f18efdb5810d30b834bdc266e</guid>
+      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20ChatGPT%20OR%20Copilot%29%20%28K-12%20OR%20school%20OR%20classroom%20OR%20teacher%20OR%20curriculum%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Schools</source>
     </item>
     <item>
       <title>AI making staff and students ‘doubt own abilities’ - Times Higher Education</title>
@@ -123,7 +123,7 @@
       <title>Springfield educators voice concern with AI in classrooms at school committee meeting - Western Mass News</title>
       <link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxObEEyeXh2d2dGQVFyeTV6ZjJLNWhBXzNXZE9adEVVQzJ2ZVpzeGpQdU82VkVtYlRVQ1pENnA0YXBhSVJJZmZCUVZGZFFRQV9YUmlOUnJZeWhwMFRzYVJlbG5peVZpY2xsUFJnQzRFc3k0THFhRDE4OXV2N1NXS1czaXdmTUZVWnJRcnFhX1lKVjRVR0g3LWhpYXF0TjM1SnBTcmEwNTEzMlQtNGc1Q0RkY0dGcnBmbUVCMUpEZzgxbFQ?oc=5</link>
       <description>Source: Google News - AI Education — Springfield educators voice concern with AI in classrooms at school committee meeting Western Mass News</description>
-      <pubDate>Fri, 18 Dec 2026 04:03:37 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 04:03:00 +0000</pubDate>
       <guid isPermaLink="false">urn:sha256:42ffbd86d0c5cda9d0810ac1db330492f5ef96207b6401c52ac3b3c2934338fb</guid>
       <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
     </item>
