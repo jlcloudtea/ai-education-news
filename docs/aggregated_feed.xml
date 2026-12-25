@@ -5,7 +5,7 @@
     <link>https://jlcloudtea.github.io/ai-education-news/</link>
     <description>Curated AI and Education news for MagicMirror</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 17:46:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:55:57 +0000</lastBuildDate>
     <ttl>60</ttl>
     <item>
       <title>Year-Ender 2026: CBSE's Biggest Changes In Schools And Board Exams; From Two Board Exams To AI Curriculum - NDTV</title>
@@ -56,12 +56,20 @@
       <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22generative%20AI%22%20OR%20LLM%29%20%28%22higher%20education%22%20OR%20university%20OR%20college%20OR%20assessment%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Higher Education</source>
     </item>
     <item>
-      <title>WA parent sues Google over Gemini AI chatbot collecting student data - The Seattle Times</title>
-      <link>https://news.google.com/rss/articles/CBMiugFBVV95cUxQTUFMcXBscEJzRnFIWFZEbXhkQzdaaEtTRWJyZUFnU1NMS3ZGYk4wczFTQ2JpTFRLbXBjenBEWDdtLWhJZUFpMDVUVWlRampqQllfMGx3eHZONjJfQjlSbUx3T3FabGNVZjA2b01BNS1FYWhLeUpxLWlTUlpvUUNNcWhhYkE1cHdMbGhGWW5MaUtYSEV3QkJJZ1FKSF9WUXdPWmxWbHV1b1ZXdGozajNZQnhwT1IzcGo1YWc?oc=5</link>
-      <description>Source: Google News - AI Education — WA parent sues Google over Gemini AI chatbot collecting student data The Seattle Times</description>
-      <pubDate>Thu, 24 Dec 2026 14:00:00 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:ce412edca3a08f232cba6fa2d597f08da5bff6c4d023570e56a23b1816bf5992</guid>
+      <title>WA parent sues Google over Gemini AI chatbot collecting student data - Longview Daily News</title>
+      <link>https://news.google.com/rss/articles/CBMimgFBVV95cUxOeHpRdWE2N1B4TDNPQUhCdnFseTI0U0VUeF9vUWtYZnpNbmU5LWFNVi16Z0s4Q2JWbEx0R1BoWWxMbkhTUmI3T01yMUhHajBIV1ZYeUR1R3RRMGZHcTcxTlBRNXpXaTBKb3M2NzhYTndtOF9GZWkwRVpkSC0zM3A4VXRMMjB0S1VtOE1sN29xUExqYTdXb0RyemFR?oc=5</link>
+      <description>Source: Google News - AI Education — WA parent sues Google over Gemini AI chatbot collecting student data Longview Daily News</description>
+      <pubDate>Thu, 24 Dec 2026 20:00:00 +0000</pubDate>
+      <guid isPermaLink="false">urn:sha256:48173a716924bf3b62b26e5e9657c9f69540aeb5055649e822d0242986c9a98f</guid>
       <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
+    </item>
+    <item>
+      <title>BeeOne Media launches AI assessment platform for students in grades 1–6 - ET Education</title>
+      <link>https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOXFmcUt2NGtUNXVoN1BpaWFYOFdEbWh6S21qSFJ1MWlJb1FjUzBxSWV1M1FPeG13cEctSEtPeGltNU95ZW5CRERKR3FCZ0U3bHJReWlPZDFkdmxraEZqTE9PM2lTYnBQSmR1RTZhdWttRnhEYmg1cmFZdDlGVERLbWFGRVhUVHFLU2tIZGFOZ0NvN0ZsSDdqRk9IbVYyZHl4ODVXN3Nya3V0NUFsOWpyNnowOXg3VGFXSk0zRmQ3R2JwQWNUSWxidHlJRzRlUXZyVl8xUm9qTErSAd4BQVVfeXFMUDZSTkg3Y2Nza1NBUjdSYjZZUTZTcGJ5ejgzS2puNHRzRXVhVFJpbjhlM19WVlVnWlVTUmhteFlxdFVKaXFvYVNJTUdPeTh4eGdsNk0yb3Ftb1FrMkR4SzdmdEdlUWk1NER6XzdSdXRuSEhfX2pKRlE1LVpnM05XaFgyWWg4aThFaUk4ZVRlWlNjM1hrc1VtNEVua3pTNU9IdGZfalQ1YnNkNnZhb3RhTUljZ0R3WGZOZFVCQzFHVDBhODRCM01VUG5OaWZwYXpveVJYMzh4RGpoM0JxQUZn?oc=5</link>
+      <description>Source: Google News - AI Higher Education — BeeOne Media launches AI assessment platform for students in grades 1–6 ET Education</description>
+      <pubDate>Thu, 24 Dec 2026 14:48:45 +0000</pubDate>
+      <guid isPermaLink="false">urn:sha256:4021b1e80bc7701ad2920a1385c86db14a2e76bbef12d3ec5f11378bc5a24a49</guid>
+      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22generative%20AI%22%20OR%20LLM%29%20%28%22higher%20education%22%20OR%20university%20OR%20college%20OR%20assessment%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Higher Education</source>
     </item>
     <item>
       <title>Empowering Higher Education Faculty Through Generative AI: A CDLTR Initiative | - UoH Herald</title>
@@ -142,14 +150,6 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">urn:sha256:f000fb67f6dac0bdaafdaa8ed2138f104a311ef7f26cdcac474bdcaa304e06de</guid>
       <source url="https://www.edsurge.com/articles_rss">EdSurge</source>
-    </item>
-    <item>
-      <title>This AI Chatbot Acts Like a Struggling 3rd Grader to Help Teachers Improve - Education Week</title>
-      <link>https://news.google.com/rss/articles/CBMitwFBVV95cUxNZHhTUHl5TG5pdXdRRFhuVE1vTE5PNmgzV2JDZGhNeWpoWEZ1a3JQaGV1WXpOeG1mUXN4ZjBTcHl4SGR0bURha09rTEh4M2hLYmRqbGVwUGFuYWJ5NE9sM2VUTGlxcUx2UVJwejh4NkMzR1hnMlFsMzNUSml4eFZtZ0xGUUZwRjFtOXdRMnRtbXVObWpwN2hhVGc5elg5SmtlOGpIa28zc2g4Y0tWMjJZdXI3bVdyTzA?oc=5</link>
-      <description>Source: Google News - AI Education — This AI Chatbot Acts Like a Struggling 3rd Grader to Help Teachers Improve Education Week</description>
-      <pubDate>Tue, 22 Dec 2026 19:06:32 +0000</pubDate>
-      <guid isPermaLink="false">urn:sha256:0f5a0280da1279491ff5ff1589c709c400c93a70fdcafd10ef7e917c7b510319</guid>
-      <source url="https://news.google.com/rss/search?q=%28AI%20OR%20%22artificial%20intelligence%22%20OR%20ChatGPT%20OR%20GenAI%29%20%28education%20OR%20school%20OR%20university%20OR%20teacher%20OR%20student%29&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News - AI Education</source>
     </item>
     <item>
       <title>How AI Is Forcing Us to Rethink the High School Experience</title>
